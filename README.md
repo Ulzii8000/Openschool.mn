@@ -1,0 +1,2 @@
+# Openschool.mn
+sample websaite
